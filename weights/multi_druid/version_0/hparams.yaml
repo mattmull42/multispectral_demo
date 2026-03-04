@@ -1,0 +1,10 @@
+batch_size: 128
+cfa_test: binary_tree
+cfa_train: binary_tree
+learning_rate: 0.0001
+max_epoch: 200
+nb_channels: 64
+nb_stages: 4
+patch_size: 64
+train_dir: input/train
+val_dir: input/val
